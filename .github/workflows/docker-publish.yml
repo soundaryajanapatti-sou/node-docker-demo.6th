@@ -23,4 +23,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: soundaryajanapatti/nodejs-app:latest
+         tags: soundaryajanapatti/nodejs-github-actions:latest

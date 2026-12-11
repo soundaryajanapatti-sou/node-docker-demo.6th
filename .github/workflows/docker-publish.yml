@@ -1,8 +1,10 @@
+
 name: Build and Push Docker Image
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
   build:
@@ -23,4 +25,4 @@ jobs:
         with:
           context: .
           push: true
-         tags: soundaryajanapatti/nodejs-github-actions:latest
+          tags: soundaryajanapatti/nodejs-github-actions:latest
